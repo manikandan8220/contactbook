@@ -18,16 +18,8 @@ SECRET_KEY = 'django-insecure-change-this'
 
 DEBUG = True
 
-ALLOWED_HOSTS = [
-    'contactbook-qoxo.onrender.com',
-    '127.0.0.1',
-    'localhost'
-]
+ALLOWED_HOSTS = ['*']
 
-CSRF_TRUSTED_ORIGINS = [
-    'https://contactbook-qoxo.onrender.com',
-    'http://127.0.0.1:8000'
-]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
